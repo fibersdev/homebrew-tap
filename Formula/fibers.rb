@@ -3,28 +3,28 @@
 class Fibers < Formula
   desc "See which of your coding-agent sessions is running where, and which needs you"
   homepage "https://fibers.dev"
-  version "0.10.17"
+  version "0.10.18"
   license :cannot_represent
 
   on_macos do
     on_arm do
-      url "https://fibers.dev/releases/plugin/0.10.17/fibers-darwin-arm64.f6712af0a1e78af1.gz"
-      sha256 "f6712af0a1e78af1c11c3ed6e58390eb9569a8e6e800bd93a0d6e494d32a91d6"
+      url "https://fibers.dev/releases/plugin/0.10.18/fibers-darwin-arm64.3d5e53f69b01798b.gz"
+      sha256 "3d5e53f69b01798b314879859984d00ec082958f282c45de3440c482dfc807ae"
     end
     on_intel do
-      url "https://fibers.dev/releases/plugin/0.10.17/fibers-darwin-x64.5e4cbd586accf1d6.gz"
-      sha256 "5e4cbd586accf1d638bec83ab764b87757ab23b1fc749b491644a0e8d4620b29"
+      url "https://fibers.dev/releases/plugin/0.10.18/fibers-darwin-x64.ba6c775b2732afe5.gz"
+      sha256 "ba6c775b2732afe586f9b87957adf80be843a1deb07855de72f9dfdc7b4d3574"
     end
   end
 
   on_linux do
     on_arm do
-      url "https://fibers.dev/releases/plugin/0.10.17/fibers-linux-arm64.69b4b4b8ed8b76d3.gz"
-      sha256 "69b4b4b8ed8b76d322bd61900aa09fc763ff01ce4b0381fddbc82d957fbdbb72"
+      url "https://fibers.dev/releases/plugin/0.10.18/fibers-linux-arm64.90011fff4b548d42.gz"
+      sha256 "90011fff4b548d42db42eb3daf7d029de4db783c618f44fe5d5674fa62c196b5"
     end
     on_intel do
-      url "https://fibers.dev/releases/plugin/0.10.17/fibers-linux-x64.68d66599f96ae145.gz"
-      sha256 "68d66599f96ae145249f0514e7572fe2dc1945e47b802a8c22873ab92b30a6c9"
+      url "https://fibers.dev/releases/plugin/0.10.18/fibers-linux-x64.492ccf70309f6154.gz"
+      sha256 "492ccf70309f61541beb9868bce6bb760cc61598b4f018afc1cfde1d40ae988d"
     end
   end
 
